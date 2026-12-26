@@ -7,7 +7,7 @@ import 'package:sass/sass.dart' as sass;
 ///
 /// All methods are heavily inspired by functions from for import priorities:
 /// https://github.com/sass/dart-sass/blob/f8b2c9111c1d5a3c07c9c8c0828b92bd87c548c9/lib/src/importer/utils.dart
-class BuildImporter extends sass.AsyncImporter {
+final class BuildImporter extends sass.AsyncImporter {
   final BuildStep _buildStep;
 
   BuildImporter(this._buildStep);

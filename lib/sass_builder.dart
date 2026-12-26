@@ -65,7 +65,7 @@ class SassBuilder implements Builder {
 
     // Compile the css.
     log.fine('compiling file: ${inputId.uri.toString()}');
-    final compileResult = await sass.compileStringToResultAsync(
+    final compileResult = await sass.compileStringAsync(
       await buildStep.readAsString(inputId),
       syntax: sass.Syntax.forPath(inputId.path),
       importers: [BuildImporter(buildStep)],

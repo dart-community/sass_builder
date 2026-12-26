@@ -1,3 +1,7 @@
+## 2.4.2
+
+- Support versions 2.x of `package:sass`.
+
 ## 2.4.1
 
 - Support versions 5.x of `package:build`.

@@ -15,7 +15,7 @@ final class LoggingAdapter implements sass.Logger {
 
   @override
   void warn(String message,
-      {FileSpan? span, Trace? trace, bool deprecation = false}) {
+      {FileSpan? span, Trace? trace, sass.Deprecation? deprecation}) {
     final highlightedMessage = switch (span) {
       null => message,
       final span => span.message(message, color: true),
